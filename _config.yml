@@ -70,9 +70,9 @@ social:
 
 # Analytics
 analytics:
-  provider               : "google-universal"
+  provider               : "custom"
   google:
-    tracking_id          : "UA-184751895-1"
+    tracking_id          :
 
 # Site Author
 author:
